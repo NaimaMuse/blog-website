@@ -1,0 +1,23 @@
+<div class="container">
+    <h3 class="text-muted mt-5 container">featured posts</h3>
+    <hr/>
+
+    <div class="row gy-4 ">
+    {% for post in featuredposts %}
+     <div class="col-lg-4 col-md-2 col-sm-2 col-9 ">
+        <div class="card">
+            <img src="{{post.image}}" class="card-imges-top" />
+            <div class="card-body">
+                <span class="tag">{{post.Category|upper}}</span>
+                <h5 class="card-title">
+                </h5>
+                <a href="">{{post.title}}</a>
+                <p class="card-text">{{post.content|truncatewords:20}}</p>
+                <p> <i class="fa fa-clock"></i> {{post.created|timesince}} ago</p>
+                <a href="" class="">read more...</a>
+            </div>
+        </div>
+     </div>
+    {% endfor %}
+ </div>
+</div>

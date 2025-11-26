@@ -1,0 +1,46 @@
+<div>
+<br />
+    <h5  class="text-muted mb-3">Meet the Author</h5>
+    <hr />
+    <div class="card">
+        <img src="https://placehold.co/600x400/EEE/31343C" alt=""   class="card-imges-top">
+        <div class="card-body">
+            <p class="card-text">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                 Dicta itaque voluptatibus quae quam sed maxime quibusdam 
+                incidunt et, doloremque ex modi tenetur
+                 nemo maiores unde vel iste. Placeat, iste possimus!
+            </p>
+            <a href="" class="btn btn-secondary rounded-lg">Learn more</a>
+        </div>
+    </div>
+    <div class="mt-5">
+        <h5 class="text-muted">Social Media</h5> <hr>
+        <p>
+            <h5><div class="btn-group">
+                <a href=""> <i class="fab fa-facebook"></i> </a>
+
+                <a href=""> <i class="fab fa-twitter"></i> </a>
+                <a href=""> <i class="fab fa-instagram"></i> </a>
+                <a href=""> <i class="fab fa-google-plus"></i> </a>
+
+            </div>
+        </h5>
+        </p>
+    </div>
+    <div class="mt-5">
+        <h5 class="text-muted">categories</h5>
+    
+        <hr>
+        <p>
+            <ul class="list-group">
+            {% for category in categories %}
+
+                  <li class="list-group-item d-glex jusfify-content-between aling-items-center">
+                  {{category.name|upper}}
+                </li>
+            {% endfor %}
+            </ul>
+        </p>
+    </div>
+</div>

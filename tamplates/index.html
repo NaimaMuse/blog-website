@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+   <div class="container">
+   <div class="row gy-4">
+    {% include './featuredposts.html' with featuredposts=featuredposts%}
+   </div>
+   <div class="row ">
+      <div 
+      class="col-lg-99.col-12 mt-5 ">
+      {% include './Latest_post.html' with post_lists=post_lists %}
+      </div>
+      <div class="container">
+      <div class="col-lg-3 col-12 mt-5">
+      {% include './sideBar.html' with categories=categories %}
+      </div>
+   </div>
+   </div>
+</div>
+
+    {% endblock content %}
